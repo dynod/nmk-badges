@@ -10,10 +10,5 @@ tasks
 extend
 config
 contribs
+changelog
 ```
-
-## Indices and tables
-
-- {ref}`genindex`
-- {ref}`modindex`
-- {ref}`search`
